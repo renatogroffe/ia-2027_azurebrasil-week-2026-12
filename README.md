@@ -35,6 +35,8 @@ Deixamos aqui nossos agradecimentos ao **Talles Valiatti (Microsoft MVP)**, ao *
 
 ![Painel 4](img/azbr-week-13.png)
 
+![Painel 5](img/azbr-week-16.jpeg)
+
 ![LinkedIn 1](img/linkedin-01.png)
 
 ![LinkedIn 2](img/linkedin-02.png)
