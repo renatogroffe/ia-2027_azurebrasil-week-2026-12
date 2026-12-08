@@ -17,7 +17,7 @@ Ferramenta de transmissão: **Microsoft Teams**
 
 Tecnologias e tópicos abordados: **Inteligência Artificial, Produtividade, Engenharia de Software, Segurança, Monitoramento, Observabilidade, GitHub Copilot, Microsoft Foundry, OpenAI, Claude, LLMs, MCP Servers, AI Gateways, Azure AI Gateway, Azure API Management, APISIX...**
 
-Número de participantes: **88 pessoas (pico de audiência ao longo da live)**
+Número de participantes: **92 pessoas (pico de audiência ao longo da live)**
 
 Link do evento: [**Site**](https://eventos.azurebrasil.cloud/azbr-week) | [**LinkedIn**](https://www.linkedin.com/posts/azbrweek-azure-azurebrasil-share-7531403676716920835-38BB/)
 
