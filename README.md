@@ -5,7 +5,7 @@ Informações sobre a mesa redonda - IA em 2027: para onde caminhamos? - que aco
 
 ## Informações sobre o evento
 
-Título da apresentação: **IA em 2027: para onde caminhamos?**
+Título do painel: **IA em 2027: para onde caminhamos?**
 
 Evento: **AzureBrasil Week 2026**
 
@@ -24,6 +24,10 @@ Link do evento: [**Site**](https://eventos.azurebrasil.cloud/azbr-week) | [**Lin
 Deixamos aqui nossos agradecimentos ao **Talles Valiatti (Microsoft MVP)**, ao **Rafael dos Santos (Microsoft MVP)** e ao **Otavio Naimeke** por todo o apoio para que participássemos do painel que encerrou o **AzureBrasil Week**.
 
 ---
+
+![Audiência](img/audiencia.png)
+
+![Painel 1](img/azbr-week-04.png)
 
 ![LinkedIn 1](img/linkedin-01.png)
 
