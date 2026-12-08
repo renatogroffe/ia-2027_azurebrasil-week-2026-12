@@ -19,6 +19,18 @@ Tecnologias e tópicos abordados: **Inteligência Artificial, Produtividade, Eng
 
 Número de participantes: **92 pessoas (pico de audiência ao longo da live)**
 
+Panelistas:
+- **Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APIsec U Ambassador, MTAC)**
+- **Milton Camara (Microsoft MVP, Grafana Champion)**
+- **Gustavo Bellini Bigardi (Microsoft MVP)**
+- **Bruno Brito (Microsoft MVP, Docker Captain, Time AzureBrasil)**
+- **Carlos Machel (Microsoft MVP, Time AzureBrasil)**
+- **Talles Valiatti (Microsoft MVP, Time AzureBrasil)**
+- **Talles Paiva (Time AzureBrasil)**
+- **Carlos Erutan (Time AzureBrasil)**
+- **Felipe Faria (Time AzureBrasil)**
+- **Michael Alves**
+
 Link do evento: [**Site**](https://eventos.azurebrasil.cloud/azbr-week) | [**LinkedIn**](https://www.linkedin.com/posts/azbrweek-azure-azurebrasil-share-7531403676716920835-38BB/)
 
 Deixamos aqui nossos agradecimentos ao **Talles Valiatti (Microsoft MVP)**, ao **Rafael dos Santos (Microsoft MVP)** e ao **Otavio Naimeke** por todo o apoio para que participássemos do painel que encerrou o **AzureBrasil Week**.
