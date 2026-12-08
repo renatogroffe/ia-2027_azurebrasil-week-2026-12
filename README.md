@@ -1,14 +1,13 @@
 # ia-2027_azurebrasil-week-2026-12
 Informações sobre a mesa redonda - IA em 2027: para onde caminhamos? - que aconteceu durante o AzureBrasil Week promovido pela AzureBrasil.cloud, um evento gratuito e online com transmissão via Microsoft Teams no dia 04/12/2026 (sexta).
 
-Link do evento: ****
-
-
 ---
 
 ## Informações sobre o evento
 
 Título da apresentação: **IA em 2027: para onde caminhamos?**
+
+Evento: **AzureBrasil Week 2026**
 
 Data: **04/12/2026 (sexta-feira)**
 
@@ -20,14 +19,14 @@ Tecnologias e tópicos abordados: **Inteligência Artificial, Produtividade, Eng
 
 Número de participantes: **88 pessoas (pico de audiência ao longo da live)**
 
-Link do evento: [**Site**](https://eventos.azurebrasil.cloud/azbr-week) | [**LinkedIn**](https://www.linkedin.com/posts/devopsheroes_o-renato-groffe-vem-amanh%C3%A3-para-falar-sobre-activity-7333601004229193730-RzD1/)
+Link do evento: [**Site**](https://eventos.azurebrasil.cloud/azbr-week) | [**LinkedIn**](https://www.linkedin.com/posts/azbrweek-azure-azurebrasil-share-7531403676716920835-38BB/)
 
-
-Deixamos aqui nossos agradecimentos ao **Daniel Ginês** e à **Aline Martins** por todo o apoio para que participássemos como palestrantes de mais uma edição do **DevOps Experience**.
-
+Deixamos aqui nossos agradecimentos ao **Talles Valiatti (Microsoft MVP)**, ao **Rafael dos Santos (Microsoft MVP)** e ao **Otavio Naimeke** por todo o apoio para que participássemos do painel que encerrou o **AzureBrasil Week**.
 
 ---
 
 ![LinkedIn 1](img/linkedin-01.png)
 
 ![LinkedIn 2](img/linkedin-02.png)
+
+![Site 1](img/site-03.png)
